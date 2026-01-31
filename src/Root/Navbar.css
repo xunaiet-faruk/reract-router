@@ -1,0 +1,21 @@
+.nav{
+  display:  flex;
+  gap: 20px;
+}
+
+a.active {
+    color: red;
+}
+
+.post{
+    border: 2px solid greenyellow;
+    padding: 30px;
+    margin-bottom: 8px;
+}
+.mainpost{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 12px;
+    margin-top: 12px;
+    
+}
